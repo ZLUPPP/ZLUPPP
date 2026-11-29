@@ -1,18 +1,30 @@
 {
-  "id": 2083,
-  "perceptualHash": "b3e56aaa4924969b",
-  "extension": ".jpeg",
-  "dominantColor": "#796E73",
-  "source": "https://reddit.com/ju0711/",
-  "artists": [],
+  "id": 7788,
+  "perceptualHash": "bb63c49c806a2f2f",
+  "extension": ".jpg",
+  "dominantColor": "#C5B6BA",
+  "source": "https://twitter.com/amagi_shino/status/1553674327874084865",
+  "artists": [
+    {
+      "id": 821,
+      "name": "天城しの🍯",
+      "patreon": "",
+      "pixiv": "https://www.pixiv.net/users/39076013",
+      "twitter": "https://twitter.com/amagi_shino",
+      "deviantArt": "",
+      "reviewStatus": "Accepted",
+      "creatorId": null,
+      "imageCount": 0
+    }
+  ],
   "uploaderId": null,
-  "uploadedAt": "2021-11-02T11:16:19.048684Z",
+  "uploadedAt": "2022-08-02T03:21:49.175462Z",
   "isNsfw": false,
   "isAnimated": false,
-  "width": 1440,
-  "height": 2560,
-  "byteSize": 758681,
-  "url": "https://cdn.waifu.best/2083.jpeg",
+  "width": 869,
+  "height": 1625,
+  "byteSize": 146024,
+  "url": "https://cdn.waifu.best/7788.jpg",
   "tags": [
     {
       "id": 12,
@@ -30,8 +42,8 @@
   "addedToAlbumAt": null,
   "albums": [],
   "quote": {
-    "text": "When you have to make a choice and don't make it, that is in itself a choice.",
-    "author": "William James",
+    "text": "Awakening is possible only for those who seek it and want it.",
+    "author": "G.I. Gurdjieff",
     "provider": "ZenQuotes"
   }
 }
