@@ -1,18 +1,30 @@
 {
-  "id": 1553,
-  "perceptualHash": "a336f4afca60854e",
-  "extension": ".png",
-  "dominantColor": "#AA8B92",
-  "source": "https://reddit.com/il0e43/",
-  "artists": [],
+  "id": 6685,
+  "perceptualHash": "cbb5c41e196a3ec1",
+  "extension": ".jpg",
+  "dominantColor": "#B2A4CE",
+  "source": "https://twitter.com/aleos696/status/1438624162273103882",
+  "artists": [
+    {
+      "id": 152,
+      "name": "仁井学 NII Manabu",
+      "patreon": "",
+      "pixiv": "",
+      "twitter": "https://mobile.twitter.com/aleos696",
+      "deviantArt": "",
+      "reviewStatus": "Accepted",
+      "creatorId": null,
+      "imageCount": 0
+    }
+  ],
   "uploaderId": null,
   "uploadedAt": "2021-11-02T11:16:19.048684Z",
   "isNsfw": false,
   "isAnimated": false,
-  "width": 2250,
-  "height": 4000,
-  "byteSize": 7521088,
-  "url": "https://cdn.waifu.best/1553.png",
+  "width": 1080,
+  "height": 1700,
+  "byteSize": 128246,
+  "url": "https://cdn.waifu.best/6685.jpg",
   "tags": [
     {
       "id": 12,
@@ -25,13 +37,13 @@
     }
   ],
   "reviewStatus": "Accepted",
-  "favorites": 1,
+  "favorites": 0,
   "likedAt": null,
   "addedToAlbumAt": null,
   "albums": [],
   "quote": {
-    "text": "Tragedy is a tool for the living to gain wisdom, not a guide by which to live.",
-    "author": "Robert F. Kennedy",
+    "text": "The final mystery is oneself.",
+    "author": "Oscar Wilde",
     "provider": "ZenQuotes"
   }
 }
