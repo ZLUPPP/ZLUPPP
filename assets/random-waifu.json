@@ -1,16 +1,16 @@
 {
-  "id": 6685,
-  "perceptualHash": "cbb5c41e196a3ec1",
+  "id": 1292,
+  "perceptualHash": "ed59d094126e3f34",
   "extension": ".jpg",
-  "dominantColor": "#B2A4CE",
-  "source": "https://twitter.com/aleos696/status/1438624162273103882",
+  "dominantColor": "#D0B9B6",
+  "source": "https://twitter.com/pro_p24/status/1283444954774171648",
   "artists": [
     {
-      "id": 152,
-      "name": "仁井学 NII Manabu",
+      "id": 371,
+      "name": "Pro-p",
       "patreon": "",
       "pixiv": "",
-      "twitter": "https://mobile.twitter.com/aleos696",
+      "twitter": "https://twitter.com/pro_p24",
       "deviantArt": "",
       "reviewStatus": "Accepted",
       "creatorId": null,
@@ -21,11 +21,20 @@
   "uploadedAt": "2021-11-02T11:16:19.048684Z",
   "isNsfw": false,
   "isAnimated": false,
-  "width": 1080,
-  "height": 1700,
-  "byteSize": 128246,
-  "url": "https://cdn.waifu.best/6685.jpg",
+  "width": 2105,
+  "height": 4096,
+  "byteSize": 741842,
+  "url": "https://cdn.waifu.best/1292.jpg",
   "tags": [
+    {
+      "id": 11,
+      "name": "Uniform",
+      "slug": "uniform",
+      "description": "Women wearing any kind of uniform, cosplay etc... ",
+      "reviewStatus": "Accepted",
+      "creatorId": null,
+      "imageCount": 0
+    },
     {
       "id": 12,
       "name": "Waifu",
@@ -37,13 +46,13 @@
     }
   ],
   "reviewStatus": "Accepted",
-  "favorites": 0,
+  "favorites": 1,
   "likedAt": null,
   "addedToAlbumAt": null,
   "albums": [],
   "quote": {
-    "text": "The final mystery is oneself.",
-    "author": "Oscar Wilde",
+    "text": "First say to yourself what you would be; and then do what you have to do.",
+    "author": "Epictetus",
     "provider": "ZenQuotes"
   }
 }
