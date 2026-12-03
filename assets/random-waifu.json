@@ -1,16 +1,16 @@
 {
-  "id": 1292,
-  "perceptualHash": "ed59d094126e3f34",
+  "id": 7783,
+  "perceptualHash": "f546d3318d658e85",
   "extension": ".jpg",
-  "dominantColor": "#D0B9B6",
-  "source": "https://twitter.com/pro_p24/status/1283444954774171648",
+  "dominantColor": "#9D89A3",
+  "source": "https://www.pixiv.net/en/artworks/100055330",
   "artists": [
     {
-      "id": 371,
-      "name": "Pro-p",
+      "id": 290,
+      "name": "teffish",
       "patreon": "",
-      "pixiv": "",
-      "twitter": "https://twitter.com/pro_p24",
+      "pixiv": "https://www.pixiv.net/users/673438",
+      "twitter": "https://twitter.com/teffish",
       "deviantArt": "",
       "reviewStatus": "Accepted",
       "creatorId": null,
@@ -18,19 +18,19 @@
     }
   ],
   "uploaderId": null,
-  "uploadedAt": "2021-11-02T11:16:19.048684Z",
+  "uploadedAt": "2022-07-31T04:43:28.449672Z",
   "isNsfw": false,
   "isAnimated": false,
-  "width": 2105,
-  "height": 4096,
-  "byteSize": 741842,
-  "url": "https://cdn.waifu.best/1292.jpg",
+  "width": 3490,
+  "height": 5967,
+  "byteSize": 12681141,
+  "url": "https://cdn.waifu.best/7783.jpg",
   "tags": [
     {
-      "id": 11,
-      "name": "Uniform",
-      "slug": "uniform",
-      "description": "Women wearing any kind of uniform, cosplay etc... ",
+      "id": 7,
+      "name": "Oppai",
+      "slug": "oppai",
+      "description": "Large-breasted women",
       "reviewStatus": "Accepted",
       "creatorId": null,
       "imageCount": 0
@@ -43,16 +43,34 @@
       "reviewStatus": "Accepted",
       "creatorId": null,
       "imageCount": 0
+    },
+    {
+      "id": 15,
+      "name": "Raiden Shogun",
+      "slug": "raiden-shogun",
+      "description": "Genshin Impact's Raiden Shogun is a fierce lady in the Genshin ranks.",
+      "reviewStatus": "Accepted",
+      "creatorId": null,
+      "imageCount": 0
+    },
+    {
+      "id": 18,
+      "name": "Genshin Impact",
+      "slug": "genshin-impact",
+      "description": "Genshin impact characters",
+      "reviewStatus": "Accepted",
+      "creatorId": null,
+      "imageCount": 0
     }
   ],
   "reviewStatus": "Accepted",
-  "favorites": 1,
+  "favorites": 0,
   "likedAt": null,
   "addedToAlbumAt": null,
   "albums": [],
   "quote": {
-    "text": "First say to yourself what you would be; and then do what you have to do.",
-    "author": "Epictetus",
+    "text": "Just throw away all thoughts of imaginary things, and stand firm in that which you are.",
+    "author": "Kabir",
     "provider": "ZenQuotes"
   }
 }
