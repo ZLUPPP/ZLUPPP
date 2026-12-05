@@ -1,16 +1,16 @@
 {
-  "id": 7783,
-  "perceptualHash": "f546d3318d658e85",
-  "extension": ".jpg",
-  "dominantColor": "#9D89A3",
-  "source": "https://www.pixiv.net/en/artworks/100055330",
+  "id": 6876,
+  "perceptualHash": "f1a2ab9ea12cc7a1",
+  "extension": ".png",
+  "dominantColor": "#6C5A5F",
+  "source": "https://www.pixiv.net/en/artworks/92261282",
   "artists": [
     {
-      "id": 290,
-      "name": "teffish",
+      "id": 66,
+      "name": "おゆわり",
       "patreon": "",
-      "pixiv": "https://www.pixiv.net/users/673438",
-      "twitter": "https://twitter.com/teffish",
+      "pixiv": "https://www.pixiv.net/users/44898022",
+      "twitter": "https://twitter.com/oyuwari_u",
       "deviantArt": "",
       "reviewStatus": "Accepted",
       "creatorId": null,
@@ -18,13 +18,13 @@
     }
   ],
   "uploaderId": null,
-  "uploadedAt": "2022-07-31T04:43:28.449672Z",
+  "uploadedAt": "2021-11-02T11:16:19.048684Z",
   "isNsfw": false,
   "isAnimated": false,
-  "width": 3490,
-  "height": 5967,
-  "byteSize": 12681141,
-  "url": "https://cdn.waifu.best/7783.jpg",
+  "width": 1013,
+  "height": 1650,
+  "byteSize": 1835519,
+  "url": "https://cdn.waifu.best/6876.png",
   "tags": [
     {
       "id": 7,
@@ -43,24 +43,6 @@
       "reviewStatus": "Accepted",
       "creatorId": null,
       "imageCount": 0
-    },
-    {
-      "id": 15,
-      "name": "Raiden Shogun",
-      "slug": "raiden-shogun",
-      "description": "Genshin Impact's Raiden Shogun is a fierce lady in the Genshin ranks.",
-      "reviewStatus": "Accepted",
-      "creatorId": null,
-      "imageCount": 0
-    },
-    {
-      "id": 18,
-      "name": "Genshin Impact",
-      "slug": "genshin-impact",
-      "description": "Genshin impact characters",
-      "reviewStatus": "Accepted",
-      "creatorId": null,
-      "imageCount": 0
     }
   ],
   "reviewStatus": "Accepted",
@@ -69,8 +51,8 @@
   "addedToAlbumAt": null,
   "albums": [],
   "quote": {
-    "text": "Just throw away all thoughts of imaginary things, and stand firm in that which you are.",
-    "author": "Kabir",
+    "text": "Give so much away people insist on paying you.",
+    "author": "Jack Butcher",
     "provider": "ZenQuotes"
   }
 }
