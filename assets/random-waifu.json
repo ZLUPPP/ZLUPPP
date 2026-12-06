@@ -1,16 +1,16 @@
 {
-  "id": 6876,
-  "perceptualHash": "f1a2ab9ea12cc7a1",
-  "extension": ".png",
-  "dominantColor": "#6C5A5F",
-  "source": "https://www.pixiv.net/en/artworks/92261282",
+  "id": 7679,
+  "perceptualHash": "c1311bc32f8d743e",
+  "extension": ".jpg",
+  "dominantColor": "#725655",
+  "source": "https://www.pixiv.net/en/artworks/98000870",
   "artists": [
     {
-      "id": 66,
-      "name": "おゆわり",
+      "id": 718,
+      "name": "ttosom",
       "patreon": "",
-      "pixiv": "https://www.pixiv.net/users/44898022",
-      "twitter": "https://twitter.com/oyuwari_u",
+      "pixiv": "https://www.pixiv.net/users/6203904",
+      "twitter": "https://twitter.com/ttosom58",
       "deviantArt": "",
       "reviewStatus": "Accepted",
       "creatorId": null,
@@ -18,13 +18,13 @@
     }
   ],
   "uploaderId": null,
-  "uploadedAt": "2021-11-02T11:16:19.048684Z",
+  "uploadedAt": "2022-05-01T07:39:49.378168Z",
   "isNsfw": false,
   "isAnimated": false,
-  "width": 1013,
-  "height": 1650,
-  "byteSize": 1835519,
-  "url": "https://cdn.waifu.best/6876.png",
+  "width": 900,
+  "height": 1163,
+  "byteSize": 1334824,
+  "url": "https://cdn.waifu.best/7679.jpg",
   "tags": [
     {
       "id": 7,
@@ -51,8 +51,8 @@
   "addedToAlbumAt": null,
   "albums": [],
   "quote": {
-    "text": "Give so much away people insist on paying you.",
-    "author": "Jack Butcher",
+    "text": "The deeper the truth in a creative work, the longer it will live.",
+    "author": "Charlie Chaplin",
     "provider": "ZenQuotes"
   }
 }
