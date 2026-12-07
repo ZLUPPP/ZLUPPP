@@ -1,16 +1,16 @@
 {
-  "id": 7679,
-  "perceptualHash": "c1311bc32f8d743e",
-  "extension": ".jpg",
-  "dominantColor": "#725655",
-  "source": "https://www.pixiv.net/en/artworks/98000870",
+  "id": 7828,
+  "perceptualHash": "e8139d7136ef060b",
+  "extension": ".png",
+  "dominantColor": "#6A4149",
+  "source": "https://www.pixiv.net/artworks/101090416",
   "artists": [
     {
-      "id": 718,
-      "name": "ttosom",
+      "id": 915,
+      "name": "Xuan Qing",
       "patreon": "",
-      "pixiv": "https://www.pixiv.net/users/6203904",
-      "twitter": "https://twitter.com/ttosom58",
+      "pixiv": "https://www.pixiv.net/users/28372735",
+      "twitter": "https://twitter.com/XuanQing0726",
       "deviantArt": "",
       "reviewStatus": "Accepted",
       "creatorId": null,
@@ -18,23 +18,14 @@
     }
   ],
   "uploaderId": null,
-  "uploadedAt": "2022-05-01T07:39:49.378168Z",
+  "uploadedAt": "2022-09-11T19:36:12.071211Z",
   "isNsfw": false,
   "isAnimated": false,
-  "width": 900,
-  "height": 1163,
-  "byteSize": 1334824,
-  "url": "https://cdn.waifu.best/7679.jpg",
+  "width": 1973,
+  "height": 3508,
+  "byteSize": 7575692,
+  "url": "https://cdn.waifu.best/7828.png",
   "tags": [
-    {
-      "id": 7,
-      "name": "Oppai",
-      "slug": "oppai",
-      "description": "Large-breasted women",
-      "reviewStatus": "Accepted",
-      "creatorId": null,
-      "imageCount": 0
-    },
     {
       "id": 12,
       "name": "Waifu",
@@ -46,13 +37,13 @@
     }
   ],
   "reviewStatus": "Accepted",
-  "favorites": 0,
+  "favorites": 1,
   "likedAt": null,
   "addedToAlbumAt": null,
   "albums": [],
   "quote": {
-    "text": "The deeper the truth in a creative work, the longer it will live.",
-    "author": "Charlie Chaplin",
+    "text": "To be alive - is Power.",
+    "author": "Emily Dickinson",
     "provider": "ZenQuotes"
   }
 }
