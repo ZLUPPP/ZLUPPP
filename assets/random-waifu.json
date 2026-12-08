@@ -1,30 +1,18 @@
 {
-  "id": 7828,
-  "perceptualHash": "e8139d7136ef060b",
-  "extension": ".png",
-  "dominantColor": "#6A4149",
-  "source": "https://www.pixiv.net/artworks/101090416",
-  "artists": [
-    {
-      "id": 915,
-      "name": "Xuan Qing",
-      "patreon": "",
-      "pixiv": "https://www.pixiv.net/users/28372735",
-      "twitter": "https://twitter.com/XuanQing0726",
-      "deviantArt": "",
-      "reviewStatus": "Accepted",
-      "creatorId": null,
-      "imageCount": 0
-    }
-  ],
+  "id": 3463,
+  "perceptualHash": "ffa98c70be864039",
+  "extension": ".jpeg",
+  "dominantColor": "#7E919A",
+  "source": "https://reddit.com/mkr6lu/",
+  "artists": [],
   "uploaderId": null,
-  "uploadedAt": "2022-09-11T19:36:12.071211Z",
+  "uploadedAt": "2021-11-02T11:16:19.048684Z",
   "isNsfw": false,
   "isAnimated": false,
-  "width": 1973,
-  "height": 3508,
-  "byteSize": 7575692,
-  "url": "https://cdn.waifu.best/7828.png",
+  "width": 1358,
+  "height": 1920,
+  "byteSize": 994249,
+  "url": "https://cdn.waifu.best/3463.jpeg",
   "tags": [
     {
       "id": 12,
@@ -37,13 +25,13 @@
     }
   ],
   "reviewStatus": "Accepted",
-  "favorites": 1,
+  "favorites": 0,
   "likedAt": null,
   "addedToAlbumAt": null,
   "albums": [],
   "quote": {
-    "text": "To be alive - is Power.",
-    "author": "Emily Dickinson",
+    "text": "Never allow someone to be your priority while allowing yourself to be their option.",
+    "author": "Mark Twain",
     "provider": "ZenQuotes"
   }
 }
