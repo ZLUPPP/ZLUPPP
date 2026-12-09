@@ -1,18 +1,30 @@
 {
-  "id": 3463,
-  "perceptualHash": "ffa98c70be864039",
-  "extension": ".jpeg",
-  "dominantColor": "#7E919A",
-  "source": "https://reddit.com/mkr6lu/",
-  "artists": [],
+  "id": 4407,
+  "perceptualHash": "d0b4601d59fb656a",
+  "extension": ".jpg",
+  "dominantColor": "#B88E7D",
+  "source": "https://www.pixiv.net/en/artworks/90214136",
+  "artists": [
+    {
+      "id": 468,
+      "name": "Ueng",
+      "patreon": "",
+      "pixiv": "https://www.pixiv.net/users/37160491",
+      "twitter": "https://twitter.com/SuJ_0",
+      "deviantArt": "",
+      "reviewStatus": "Accepted",
+      "creatorId": null,
+      "imageCount": 0
+    }
+  ],
   "uploaderId": null,
   "uploadedAt": "2021-11-02T11:16:19.048684Z",
   "isNsfw": false,
   "isAnimated": false,
-  "width": 1358,
-  "height": 1920,
-  "byteSize": 994249,
-  "url": "https://cdn.waifu.best/3463.jpeg",
+  "width": 3795,
+  "height": 5464,
+  "byteSize": 3065931,
+  "url": "https://cdn.waifu.best/4407.jpg",
   "tags": [
     {
       "id": 12,
@@ -30,8 +42,8 @@
   "addedToAlbumAt": null,
   "albums": [],
   "quote": {
-    "text": "Never allow someone to be your priority while allowing yourself to be their option.",
-    "author": "Mark Twain",
+    "text": "The future is not a gift. It is an achievement.",
+    "author": "Robert F. Kennedy",
     "provider": "ZenQuotes"
   }
 }
