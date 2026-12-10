@@ -1,16 +1,16 @@
 {
-  "id": 4407,
-  "perceptualHash": "d0b4601d59fb656a",
-  "extension": ".jpg",
-  "dominantColor": "#B88E7D",
-  "source": "https://www.pixiv.net/en/artworks/90214136",
+  "id": 6972,
+  "perceptualHash": "e3b88dc698753658",
+  "extension": ".png",
+  "dominantColor": "#BFB5B6",
+  "source": "https://www.pixiv.net/en/artworks/90143947",
   "artists": [
     {
-      "id": 468,
-      "name": "Ueng",
+      "id": 352,
+      "name": "蒼ウサギ",
       "patreon": "",
-      "pixiv": "https://www.pixiv.net/users/37160491",
-      "twitter": "https://twitter.com/SuJ_0",
+      "pixiv": "https://www.pixiv.net/users/19095613",
+      "twitter": "https://twitter.com/AoUSA0328",
       "deviantArt": "",
       "reviewStatus": "Accepted",
       "creatorId": null,
@@ -21,10 +21,10 @@
   "uploadedAt": "2021-11-02T11:16:19.048684Z",
   "isNsfw": false,
   "isAnimated": false,
-  "width": 3795,
-  "height": 5464,
-  "byteSize": 3065931,
-  "url": "https://cdn.waifu.best/4407.jpg",
+  "width": 2000,
+  "height": 4000,
+  "byteSize": 2629444,
+  "url": "https://cdn.waifu.best/6972.png",
   "tags": [
     {
       "id": 12,
@@ -37,13 +37,13 @@
     }
   ],
   "reviewStatus": "Accepted",
-  "favorites": 0,
+  "favorites": 1,
   "likedAt": null,
   "addedToAlbumAt": null,
   "albums": [],
   "quote": {
-    "text": "The future is not a gift. It is an achievement.",
-    "author": "Robert F. Kennedy",
+    "text": "There is only one thing in the world worse than being talked about, and that is not being talked about.",
+    "author": "Oscar Wilde",
     "provider": "ZenQuotes"
   }
 }
