@@ -1,16 +1,16 @@
 {
-  "id": 6972,
-  "perceptualHash": "e3b88dc698753658",
+  "id": 7247,
+  "perceptualHash": "fd2d7664489a6552",
   "extension": ".png",
-  "dominantColor": "#BFB5B6",
-  "source": "https://www.pixiv.net/en/artworks/90143947",
+  "dominantColor": "#6F4E4D",
+  "source": "https://www.pixiv.net/en/artworks/86527954",
   "artists": [
     {
-      "id": 352,
-      "name": "蒼ウサギ",
+      "id": 55,
+      "name": "黒兎ゆう",
       "patreon": "",
-      "pixiv": "https://www.pixiv.net/users/19095613",
-      "twitter": "https://twitter.com/AoUSA0328",
+      "pixiv": "https://www.pixiv.net/users/4384618",
+      "twitter": "https://twitter.com/kurotoyu816",
       "deviantArt": "",
       "reviewStatus": "Accepted",
       "creatorId": null,
@@ -18,13 +18,13 @@
     }
   ],
   "uploaderId": null,
-  "uploadedAt": "2021-11-02T11:16:19.048684Z",
+  "uploadedAt": "2021-11-29T13:42:13.543458Z",
   "isNsfw": false,
   "isAnimated": false,
-  "width": 2000,
-  "height": 4000,
-  "byteSize": 2629444,
-  "url": "https://cdn.waifu.best/6972.png",
+  "width": 1814,
+  "height": 2765,
+  "byteSize": 4090663,
+  "url": "https://cdn.waifu.best/7247.png",
   "tags": [
     {
       "id": 12,
@@ -37,13 +37,13 @@
     }
   ],
   "reviewStatus": "Accepted",
-  "favorites": 1,
+  "favorites": 0,
   "likedAt": null,
   "addedToAlbumAt": null,
   "albums": [],
   "quote": {
-    "text": "There is only one thing in the world worse than being talked about, and that is not being talked about.",
-    "author": "Oscar Wilde",
+    "text": "Humans and prosperity never endure side by side for long.",
+    "author": "Herodotus",
     "provider": "ZenQuotes"
   }
 }
