@@ -1,16 +1,16 @@
 {
-  "id": 7247,
-  "perceptualHash": "fd2d7664489a6552",
-  "extension": ".png",
-  "dominantColor": "#6F4E4D",
-  "source": "https://www.pixiv.net/en/artworks/86527954",
+  "id": 8062,
+  "perceptualHash": "cf74d24a9a3934a6",
+  "extension": ".jpg",
+  "dominantColor": "#ADA7D3",
+  "source": "https://www.pixiv.net/en/artworks/104399740",
   "artists": [
     {
-      "id": 55,
-      "name": "黒兎ゆう",
+      "id": 968,
+      "name": "Maharaga",
       "patreon": "",
-      "pixiv": "https://www.pixiv.net/users/4384618",
-      "twitter": "https://twitter.com/kurotoyu816",
+      "pixiv": "https://www.pixiv.net/users/22603200",
+      "twitter": "https://twitter.com/AI_dailyPic",
       "deviantArt": "",
       "reviewStatus": "Accepted",
       "creatorId": null,
@@ -18,14 +18,32 @@
     }
   ],
   "uploaderId": null,
-  "uploadedAt": "2021-11-29T13:42:13.543458Z",
+  "uploadedAt": "2023-01-11T10:54:42.131672Z",
   "isNsfw": false,
   "isAnimated": false,
-  "width": 1814,
-  "height": 2765,
-  "byteSize": 4090663,
-  "url": "https://cdn.waifu.best/7247.png",
+  "width": 1080,
+  "height": 1920,
+  "byteSize": 1302379,
+  "url": "https://cdn.waifu.best/8062.jpg",
   "tags": [
+    {
+      "id": 7,
+      "name": "Oppai",
+      "slug": "oppai",
+      "description": "Large-breasted women",
+      "reviewStatus": "Accepted",
+      "creatorId": null,
+      "imageCount": 0
+    },
+    {
+      "id": 11,
+      "name": "Uniform",
+      "slug": "uniform",
+      "description": "Women wearing any kind of uniform, cosplay etc... ",
+      "reviewStatus": "Accepted",
+      "creatorId": null,
+      "imageCount": 0
+    },
     {
       "id": 12,
       "name": "Waifu",
@@ -37,13 +55,13 @@
     }
   ],
   "reviewStatus": "Accepted",
-  "favorites": 0,
+  "favorites": 1,
   "likedAt": null,
   "addedToAlbumAt": null,
   "albums": [],
   "quote": {
-    "text": "Humans and prosperity never endure side by side for long.",
-    "author": "Herodotus",
+    "text": "If I can stop one heart from breaking, I shall not live in vain.",
+    "author": "Emily Dickinson",
     "provider": "ZenQuotes"
   }
 }
