@@ -1,16 +1,16 @@
 {
-  "id": 8062,
-  "perceptualHash": "cf74d24a9a3934a6",
+  "id": 7798,
+  "perceptualHash": "a9286860d79b4d7d",
   "extension": ".jpg",
-  "dominantColor": "#ADA7D3",
-  "source": "https://www.pixiv.net/en/artworks/104399740",
+  "dominantColor": "#B79F93",
+  "source": "https://www.pixiv.net/en/artworks/89294023",
   "artists": [
     {
-      "id": 968,
-      "name": "Maharaga",
+      "id": 856,
+      "name": "LU",
       "patreon": "",
-      "pixiv": "https://www.pixiv.net/users/22603200",
-      "twitter": "https://twitter.com/AI_dailyPic",
+      "pixiv": "https://www.pixiv.net/users/20224245",
+      "twitter": "https://twitter.com/LU48469725",
       "deviantArt": "",
       "reviewStatus": "Accepted",
       "creatorId": null,
@@ -18,28 +18,19 @@
     }
   ],
   "uploaderId": null,
-  "uploadedAt": "2023-01-11T10:54:42.131672Z",
+  "uploadedAt": "2022-08-29T16:46:04.93949Z",
   "isNsfw": false,
   "isAnimated": false,
-  "width": 1080,
-  "height": 1920,
-  "byteSize": 1302379,
-  "url": "https://cdn.waifu.best/8062.jpg",
+  "width": 2007,
+  "height": 3472,
+  "byteSize": 5429004,
+  "url": "https://cdn.waifu.best/7798.jpg",
   "tags": [
     {
       "id": 7,
       "name": "Oppai",
       "slug": "oppai",
       "description": "Large-breasted women",
-      "reviewStatus": "Accepted",
-      "creatorId": null,
-      "imageCount": 0
-    },
-    {
-      "id": 11,
-      "name": "Uniform",
-      "slug": "uniform",
-      "description": "Women wearing any kind of uniform, cosplay etc... ",
       "reviewStatus": "Accepted",
       "creatorId": null,
       "imageCount": 0
@@ -55,13 +46,13 @@
     }
   ],
   "reviewStatus": "Accepted",
-  "favorites": 1,
+  "favorites": 0,
   "likedAt": null,
   "addedToAlbumAt": null,
   "albums": [],
   "quote": {
-    "text": "If I can stop one heart from breaking, I shall not live in vain.",
-    "author": "Emily Dickinson",
+    "text": "If you want work well done, select a busy man; the other kind has no time.",
+    "author": "Elbert Hubbard",
     "provider": "ZenQuotes"
   }
 }
