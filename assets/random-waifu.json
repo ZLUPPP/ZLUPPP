@@ -1,40 +1,19 @@
 {
-  "id": 7798,
-  "perceptualHash": "a9286860d79b4d7d",
-  "extension": ".jpg",
-  "dominantColor": "#B79F93",
-  "source": "https://www.pixiv.net/en/artworks/89294023",
-  "artists": [
-    {
-      "id": 856,
-      "name": "LU",
-      "patreon": "",
-      "pixiv": "https://www.pixiv.net/users/20224245",
-      "twitter": "https://twitter.com/LU48469725",
-      "deviantArt": "",
-      "reviewStatus": "Accepted",
-      "creatorId": null,
-      "imageCount": 0
-    }
-  ],
+  "id": 4623,
+  "perceptualHash": "c31ebcc7606b0ef0",
+  "extension": ".jpeg",
+  "dominantColor": "#493F4E",
+  "source": "https://reddit.com/nrcqks/",
+  "artists": [],
   "uploaderId": null,
-  "uploadedAt": "2022-08-29T16:46:04.93949Z",
+  "uploadedAt": "2021-11-02T11:16:19.048684Z",
   "isNsfw": false,
   "isAnimated": false,
-  "width": 2007,
-  "height": 3472,
-  "byteSize": 5429004,
-  "url": "https://cdn.waifu.best/7798.jpg",
+  "width": 1536,
+  "height": 2048,
+  "byteSize": 338463,
+  "url": "https://cdn.waifu.best/4623.jpeg",
   "tags": [
-    {
-      "id": 7,
-      "name": "Oppai",
-      "slug": "oppai",
-      "description": "Large-breasted women",
-      "reviewStatus": "Accepted",
-      "creatorId": null,
-      "imageCount": 0
-    },
     {
       "id": 12,
       "name": "Waifu",
@@ -46,13 +25,13 @@
     }
   ],
   "reviewStatus": "Accepted",
-  "favorites": 0,
+  "favorites": 1,
   "likedAt": null,
   "addedToAlbumAt": null,
   "albums": [],
   "quote": {
-    "text": "If you want work well done, select a busy man; the other kind has no time.",
-    "author": "Elbert Hubbard",
+    "text": "Receive without complaint, Work with fate.",
+    "author": "Ming-Dao Deng",
     "provider": "ZenQuotes"
   }
 }
