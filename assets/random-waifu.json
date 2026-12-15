@@ -1,18 +1,18 @@
 {
-  "id": 4623,
-  "perceptualHash": "c31ebcc7606b0ef0",
-  "extension": ".jpeg",
-  "dominantColor": "#493F4E",
-  "source": "https://reddit.com/nrcqks/",
+  "id": 4671,
+  "perceptualHash": "c07b17eb2bc47e40",
+  "extension": ".png",
+  "dominantColor": "#6D626A",
+  "source": "https://reddit.com/nzdge6/",
   "artists": [],
   "uploaderId": null,
   "uploadedAt": "2021-11-02T11:16:19.048684Z",
   "isNsfw": false,
   "isAnimated": false,
-  "width": 1536,
-  "height": 2048,
-  "byteSize": 338463,
-  "url": "https://cdn.waifu.best/4623.jpeg",
+  "width": 2250,
+  "height": 4000,
+  "byteSize": 8397428,
+  "url": "https://cdn.waifu.best/4671.png",
   "tags": [
     {
       "id": 12,
@@ -25,13 +25,13 @@
     }
   ],
   "reviewStatus": "Accepted",
-  "favorites": 1,
+  "favorites": 2,
   "likedAt": null,
   "addedToAlbumAt": null,
   "albums": [],
   "quote": {
-    "text": "Receive without complaint, Work with fate.",
-    "author": "Ming-Dao Deng",
+    "text": "Take good advice, make sure it is good advice, then do it your way.",
+    "author": "Vidal Sassoon",
     "provider": "ZenQuotes"
   }
 }
