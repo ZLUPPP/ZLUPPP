@@ -1,19 +1,28 @@
 {
-  "id": 4671,
-  "perceptualHash": "c07b17eb2bc47e40",
+  "id": 3161,
+  "perceptualHash": "895cb612d1bbf093",
   "extension": ".png",
-  "dominantColor": "#6D626A",
-  "source": "https://reddit.com/nzdge6/",
+  "dominantColor": "#7E6B5C",
+  "source": "https://reddit.com/m0ihgc/",
   "artists": [],
   "uploaderId": null,
   "uploadedAt": "2021-11-02T11:16:19.048684Z",
   "isNsfw": false,
   "isAnimated": false,
-  "width": 2250,
-  "height": 4000,
-  "byteSize": 8397428,
-  "url": "https://cdn.waifu.best/4671.png",
+  "width": 2880,
+  "height": 6400,
+  "byteSize": 11030577,
+  "url": "https://cdn.waifu.best/3161.png",
   "tags": [
+    {
+      "id": 11,
+      "name": "Uniform",
+      "slug": "uniform",
+      "description": "Women wearing any kind of uniform, cosplay etc... ",
+      "reviewStatus": "Accepted",
+      "creatorId": null,
+      "imageCount": 0
+    },
     {
       "id": 12,
       "name": "Waifu",
@@ -25,13 +34,13 @@
     }
   ],
   "reviewStatus": "Accepted",
-  "favorites": 2,
+  "favorites": 1,
   "likedAt": null,
   "addedToAlbumAt": null,
   "albums": [],
   "quote": {
-    "text": "Take good advice, make sure it is good advice, then do it your way.",
-    "author": "Vidal Sassoon",
+    "text": "Success is within the reach of just about everyone.",
+    "author": "Lolly Daskal",
     "provider": "ZenQuotes"
   }
 }
