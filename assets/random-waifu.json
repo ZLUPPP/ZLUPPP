@@ -1,16 +1,16 @@
 {
-  "id": 7846,
-  "perceptualHash": "d4d66b9d93e81c22",
-  "extension": ".png",
-  "dominantColor": "#A19D9F",
-  "source": "https://www.pixiv.net/en/artworks/101323740",
+  "id": 7679,
+  "perceptualHash": "c1311bc32f8d743e",
+  "extension": ".jpg",
+  "dominantColor": "#725655",
+  "source": "https://www.pixiv.net/en/artworks/98000870",
   "artists": [
     {
-      "id": 642,
-      "name": "ポッペ",
+      "id": 718,
+      "name": "ttosom",
       "patreon": "",
-      "pixiv": "https://www.pixiv.net/users/51576208",
-      "twitter": "https://twitter.com/po_ppe_",
+      "pixiv": "https://www.pixiv.net/users/6203904",
+      "twitter": "https://twitter.com/ttosom58",
       "deviantArt": "",
       "reviewStatus": "Accepted",
       "creatorId": null,
@@ -18,13 +18,13 @@
     }
   ],
   "uploaderId": null,
-  "uploadedAt": "2022-09-18T18:35:03.351549Z",
+  "uploadedAt": "2022-05-01T07:39:49.378168Z",
   "isNsfw": false,
   "isAnimated": false,
-  "width": 1000,
-  "height": 1649,
-  "byteSize": 3097079,
-  "url": "https://cdn.waifu.best/7846.png",
+  "width": 900,
+  "height": 1163,
+  "byteSize": 1334824,
+  "url": "https://cdn.waifu.best/7679.jpg",
   "tags": [
     {
       "id": 7,
@@ -51,8 +51,8 @@
   "addedToAlbumAt": null,
   "albums": [],
   "quote": {
-    "text": "If you do not get the chills when you set your goal you're not setting big enough goals.",
-    "author": "Bob Proctor",
+    "text": "People inspire you, or they drain you. Pick them wisely.",
+    "author": "Les Brown",
     "provider": "ZenQuotes"
   }
 }
