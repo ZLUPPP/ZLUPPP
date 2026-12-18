@@ -1,16 +1,16 @@
 {
-  "id": 7679,
-  "perceptualHash": "c1311bc32f8d743e",
+  "id": 405,
+  "perceptualHash": "8db45b46d89b4279",
   "extension": ".jpg",
-  "dominantColor": "#725655",
-  "source": "https://www.pixiv.net/en/artworks/98000870",
+  "dominantColor": "#964B43",
+  "source": "https://twitter.com/hoshina_yoi/status/1182502963341746176",
   "artists": [
     {
-      "id": 718,
-      "name": "ttosom",
+      "id": 76,
+      "name": "star741/2월일페 Q14/RAUM",
       "patreon": "",
-      "pixiv": "https://www.pixiv.net/users/6203904",
-      "twitter": "https://twitter.com/ttosom58",
+      "pixiv": "https://www.pixiv.net/users/5851220",
+      "twitter": "https://twitter.com/hoshina_yoi",
       "deviantArt": "",
       "reviewStatus": "Accepted",
       "creatorId": null,
@@ -18,13 +18,16 @@
     }
   ],
   "uploaderId": null,
-  "uploadedAt": "2022-05-01T07:39:49.378168Z",
+  "uploadedAt": "2021-11-02T11:16:19.048684Z",
   "isNsfw": false,
   "isAnimated": false,
-  "width": 900,
-  "height": 1163,
-  "byteSize": 1334824,
-  "url": "https://cdn.waifu.best/7679.jpg",
+  "width": 1304,
+  "height": 2048,
+  "byteSize": 201685,
+  "url": "https://cdn.waifu.best/405.jpg",
+  "url_23m": "https://waifu-best.s3-fra.23m.com/405.jpg",
+  "url_gcore": "https://gcore-cdn.waifu.best/405.jpg",
+  "url_ovh": "https://waifu-best.s3.de.io.cloud.ovh.net/405.jpg",
   "tags": [
     {
       "id": 7,
@@ -46,13 +49,13 @@
     }
   ],
   "reviewStatus": "Accepted",
-  "favorites": 1,
+  "favorites": 2,
   "likedAt": null,
   "addedToAlbumAt": null,
   "albums": [],
   "quote": {
-    "text": "People inspire you, or they drain you. Pick them wisely.",
-    "author": "Les Brown",
+    "text": "The most tragic thing in the world is a man of genius who is not a man of honor.",
+    "author": "George Bernard Shaw",
     "provider": "ZenQuotes"
   }
 }
