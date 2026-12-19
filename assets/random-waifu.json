@@ -1,16 +1,16 @@
 {
-  "id": 405,
-  "perceptualHash": "8db45b46d89b4279",
+  "id": 6981,
+  "perceptualHash": "e0951916267f07fc",
   "extension": ".jpg",
-  "dominantColor": "#964B43",
-  "source": "https://twitter.com/hoshina_yoi/status/1182502963341746176",
+  "dominantColor": "#715E5B",
+  "source": "https://twitter.com/tomorrow_0/status/1454400093730136079",
   "artists": [
     {
-      "id": 76,
-      "name": "star741/2월일페 Q14/RAUM",
+      "id": 156,
+      "name": "ともー@FF42【M29,30】",
       "patreon": "",
-      "pixiv": "https://www.pixiv.net/users/5851220",
-      "twitter": "https://twitter.com/hoshina_yoi",
+      "pixiv": "https://www.pixiv.net/member.php?id=1801112",
+      "twitter": "https://twitter.com/tomorrow_0",
       "deviantArt": "",
       "reviewStatus": "Accepted",
       "creatorId": null,
@@ -21,23 +21,14 @@
   "uploadedAt": "2021-11-02T11:16:19.048684Z",
   "isNsfw": false,
   "isAnimated": false,
-  "width": 1304,
-  "height": 2048,
-  "byteSize": 201685,
-  "url": "https://cdn.waifu.best/405.jpg",
-  "url_23m": "https://waifu-best.s3-fra.23m.com/405.jpg",
-  "url_gcore": "https://gcore-cdn.waifu.best/405.jpg",
-  "url_ovh": "https://waifu-best.s3.de.io.cloud.ovh.net/405.jpg",
+  "width": 1550,
+  "height": 2150,
+  "byteSize": 505000,
+  "url": "https://cdn.waifu.best/6981.jpg",
+  "url_23m": "https://waifu-best.s3-fra.23m.com/6981.jpg",
+  "url_gcore": "https://gcore-cdn.waifu.best/6981.jpg",
+  "url_ovh": "https://waifu-best.s3.de.io.cloud.ovh.net/6981.jpg",
   "tags": [
-    {
-      "id": 7,
-      "name": "Oppai",
-      "slug": "oppai",
-      "description": "Large-breasted women",
-      "reviewStatus": "Accepted",
-      "creatorId": null,
-      "imageCount": 0
-    },
     {
       "id": 12,
       "name": "Waifu",
@@ -49,13 +40,13 @@
     }
   ],
   "reviewStatus": "Accepted",
-  "favorites": 2,
+  "favorites": 1,
   "likedAt": null,
   "addedToAlbumAt": null,
   "albums": [],
   "quote": {
-    "text": "The most tragic thing in the world is a man of genius who is not a man of honor.",
-    "author": "George Bernard Shaw",
+    "text": "Everybody by your side ain't on your side.",
+    "author": "Steve Harvey",
     "provider": "ZenQuotes"
   }
 }
