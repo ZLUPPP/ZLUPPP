@@ -1,16 +1,16 @@
 {
-  "id": 6981,
-  "perceptualHash": "e0951916267f07fc",
+  "id": 7448,
+  "perceptualHash": "940c5b9bc89bacb9",
   "extension": ".jpg",
-  "dominantColor": "#715E5B",
-  "source": "https://twitter.com/tomorrow_0/status/1454400093730136079",
+  "dominantColor": "#624F6E",
+  "source": "https://www.pixiv.net/en/artworks/91550773",
   "artists": [
     {
-      "id": 156,
-      "name": "ともー@FF42【M29,30】",
+      "id": 469,
+      "name": "乌橄榄菜",
       "patreon": "",
-      "pixiv": "https://www.pixiv.net/member.php?id=1801112",
-      "twitter": "https://twitter.com/tomorrow_0",
+      "pixiv": "https://www.pixiv.net/users/21505771",
+      "twitter": "https://twitter.com/WUGLC",
       "deviantArt": "",
       "reviewStatus": "Accepted",
       "creatorId": null,
@@ -18,16 +18,16 @@
     }
   ],
   "uploaderId": null,
-  "uploadedAt": "2021-11-02T11:16:19.048684Z",
+  "uploadedAt": "2022-01-30T10:06:54.373794Z",
   "isNsfw": false,
   "isAnimated": false,
-  "width": 1550,
-  "height": 2150,
-  "byteSize": 505000,
-  "url": "https://cdn.waifu.best/6981.jpg",
-  "url_23m": "https://waifu-best.s3-fra.23m.com/6981.jpg",
-  "url_gcore": "https://gcore-cdn.waifu.best/6981.jpg",
-  "url_ovh": "https://waifu-best.s3.de.io.cloud.ovh.net/6981.jpg",
+  "width": 2500,
+  "height": 4373,
+  "byteSize": 6900403,
+  "url": "https://cdn.waifu.best/7448.jpg",
+  "url_23m": "https://waifu-best.s3-fra.23m.com/7448.jpg",
+  "url_gcore": "https://gcore-cdn.waifu.best/7448.jpg",
+  "url_ovh": "https://waifu-best.s3.de.io.cloud.ovh.net/7448.jpg",
   "tags": [
     {
       "id": 12,
@@ -37,16 +37,34 @@
       "reviewStatus": "Accepted",
       "creatorId": null,
       "imageCount": 0
+    },
+    {
+      "id": 15,
+      "name": "Raiden Shogun",
+      "slug": "raiden-shogun",
+      "description": "Genshin Impact's Raiden Shogun is a fierce lady in the Genshin ranks.",
+      "reviewStatus": "Accepted",
+      "creatorId": null,
+      "imageCount": 0
+    },
+    {
+      "id": 18,
+      "name": "Genshin Impact",
+      "slug": "genshin-impact",
+      "description": "Genshin impact characters",
+      "reviewStatus": "Accepted",
+      "creatorId": null,
+      "imageCount": 0
     }
   ],
   "reviewStatus": "Accepted",
-  "favorites": 1,
+  "favorites": 2,
   "likedAt": null,
   "addedToAlbumAt": null,
   "albums": [],
   "quote": {
-    "text": "Everybody by your side ain't on your side.",
-    "author": "Steve Harvey",
+    "text": "The more you like yourself, the less you are like anyone else, which makes you unique.",
+    "author": "Walt Disney",
     "provider": "ZenQuotes"
   }
 }
