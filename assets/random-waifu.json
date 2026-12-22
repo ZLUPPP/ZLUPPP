@@ -1,16 +1,16 @@
 {
-  "id": 7448,
-  "perceptualHash": "940c5b9bc89bacb9",
+  "id": 8111,
+  "perceptualHash": "daab86a6e2cb191c",
   "extension": ".jpg",
-  "dominantColor": "#624F6E",
-  "source": "https://www.pixiv.net/en/artworks/91550773",
+  "dominantColor": "#9A9BA3",
+  "source": "https://www.pixiv.net/en/artworks/107306360",
   "artists": [
     {
-      "id": 469,
-      "name": "乌橄榄菜",
+      "id": 30,
+      "name": "Aibek",
       "patreon": "",
-      "pixiv": "https://www.pixiv.net/users/21505771",
-      "twitter": "https://twitter.com/WUGLC",
+      "pixiv": "https://www.pixiv.net/users/17706054",
+      "twitter": "https://twitter.com/Aibek_U",
       "deviantArt": "",
       "reviewStatus": "Accepted",
       "creatorId": null,
@@ -18,17 +18,26 @@
     }
   ],
   "uploaderId": null,
-  "uploadedAt": "2022-01-30T10:06:54.373794Z",
+  "uploadedAt": "2023-05-04T10:20:14.236626Z",
   "isNsfw": false,
   "isAnimated": false,
-  "width": 2500,
-  "height": 4373,
-  "byteSize": 6900403,
-  "url": "https://cdn.waifu.best/7448.jpg",
-  "url_23m": "https://waifu-best.s3-fra.23m.com/7448.jpg",
-  "url_gcore": "https://gcore-cdn.waifu.best/7448.jpg",
-  "url_ovh": "https://waifu-best.s3.de.io.cloud.ovh.net/7448.jpg",
+  "width": 2000,
+  "height": 3305,
+  "byteSize": 4037393,
+  "url": "https://cdn.waifu.best/8111.jpg",
+  "url_23m": "https://waifu-best.s3-fra.23m.com/8111.jpg",
+  "url_gcore": "https://gcore-cdn.waifu.best/8111.jpg",
+  "url_ovh": "https://waifu-best.s3.de.io.cloud.ovh.net/8111.jpg",
   "tags": [
+    {
+      "id": 7,
+      "name": "Oppai",
+      "slug": "oppai",
+      "description": "Large-breasted women",
+      "reviewStatus": "Accepted",
+      "creatorId": null,
+      "imageCount": 0
+    },
     {
       "id": 12,
       "name": "Waifu",
@@ -37,34 +46,16 @@
       "reviewStatus": "Accepted",
       "creatorId": null,
       "imageCount": 0
-    },
-    {
-      "id": 15,
-      "name": "Raiden Shogun",
-      "slug": "raiden-shogun",
-      "description": "Genshin Impact's Raiden Shogun is a fierce lady in the Genshin ranks.",
-      "reviewStatus": "Accepted",
-      "creatorId": null,
-      "imageCount": 0
-    },
-    {
-      "id": 18,
-      "name": "Genshin Impact",
-      "slug": "genshin-impact",
-      "description": "Genshin impact characters",
-      "reviewStatus": "Accepted",
-      "creatorId": null,
-      "imageCount": 0
     }
   ],
   "reviewStatus": "Accepted",
-  "favorites": 2,
+  "favorites": 0,
   "likedAt": null,
   "addedToAlbumAt": null,
   "albums": [],
   "quote": {
-    "text": "The more you like yourself, the less you are like anyone else, which makes you unique.",
-    "author": "Walt Disney",
+    "text": "It's not about what it is, it's about what it can become.",
+    "author": "Dr. Seuss",
     "provider": "ZenQuotes"
   }
 }
