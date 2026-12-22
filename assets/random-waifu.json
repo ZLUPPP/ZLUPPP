@@ -1,16 +1,16 @@
 {
-  "id": 8111,
-  "perceptualHash": "daab86a6e2cb191c",
-  "extension": ".jpg",
-  "dominantColor": "#9A9BA3",
-  "source": "https://www.pixiv.net/en/artworks/107306360",
+  "id": 7585,
+  "perceptualHash": "92bb2994cc91956f",
+  "extension": ".png",
+  "dominantColor": "#7C6B6C",
+  "source": "https://www.pixiv.net/en/artworks/96801458",
   "artists": [
     {
-      "id": 30,
-      "name": "Aibek",
+      "id": 261,
+      "name": "MarineSnow",
       "patreon": "",
-      "pixiv": "https://www.pixiv.net/users/17706054",
-      "twitter": "https://twitter.com/Aibek_U",
+      "pixiv": "https://www.pixiv.net/users/13534898",
+      "twitter": "https://twitter.com/MarineSnow257",
       "deviantArt": "",
       "reviewStatus": "Accepted",
       "creatorId": null,
@@ -18,16 +18,16 @@
     }
   ],
   "uploaderId": null,
-  "uploadedAt": "2023-05-04T10:20:14.236626Z",
+  "uploadedAt": "2022-03-20T16:44:36.341056Z",
   "isNsfw": false,
   "isAnimated": false,
-  "width": 2000,
-  "height": 3305,
-  "byteSize": 4037393,
-  "url": "https://cdn.waifu.best/8111.jpg",
-  "url_23m": "https://waifu-best.s3-fra.23m.com/8111.jpg",
-  "url_gcore": "https://gcore-cdn.waifu.best/8111.jpg",
-  "url_ovh": "https://waifu-best.s3.de.io.cloud.ovh.net/8111.jpg",
+  "width": 1175,
+  "height": 1754,
+  "byteSize": 2189565,
+  "url": "https://cdn.waifu.best/7585.png",
+  "url_23m": "https://waifu-best.s3-fra.23m.com/7585.png",
+  "url_gcore": "https://gcore-cdn.waifu.best/7585.png",
+  "url_ovh": "https://waifu-best.s3.de.io.cloud.ovh.net/7585.png",
   "tags": [
     {
       "id": 7,
@@ -49,13 +49,13 @@
     }
   ],
   "reviewStatus": "Accepted",
-  "favorites": 0,
+  "favorites": 1,
   "likedAt": null,
   "addedToAlbumAt": null,
   "albums": [],
   "quote": {
-    "text": "It's not about what it is, it's about what it can become.",
-    "author": "Dr. Seuss",
+    "text": "Truth is exact correspondence with reality.",
+    "author": "Paramahansa Yogananda",
     "provider": "ZenQuotes"
   }
 }
