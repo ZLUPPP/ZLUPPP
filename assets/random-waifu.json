@@ -1,43 +1,22 @@
 {
-  "id": 7585,
-  "perceptualHash": "92bb2994cc91956f",
+  "id": 1553,
+  "perceptualHash": "a336f4afca60854e",
   "extension": ".png",
-  "dominantColor": "#7C6B6C",
-  "source": "https://www.pixiv.net/en/artworks/96801458",
-  "artists": [
-    {
-      "id": 261,
-      "name": "MarineSnow",
-      "patreon": "",
-      "pixiv": "https://www.pixiv.net/users/13534898",
-      "twitter": "https://twitter.com/MarineSnow257",
-      "deviantArt": "",
-      "reviewStatus": "Accepted",
-      "creatorId": null,
-      "imageCount": 0
-    }
-  ],
+  "dominantColor": "#AA8B92",
+  "source": "https://reddit.com/il0e43/",
+  "artists": [],
   "uploaderId": null,
-  "uploadedAt": "2022-03-20T16:44:36.341056Z",
+  "uploadedAt": "2021-11-02T11:16:19.048684Z",
   "isNsfw": false,
   "isAnimated": false,
-  "width": 1175,
-  "height": 1754,
-  "byteSize": 2189565,
-  "url": "https://cdn.waifu.best/7585.png",
-  "url_23m": "https://waifu-best.s3-fra.23m.com/7585.png",
-  "url_gcore": "https://gcore-cdn.waifu.best/7585.png",
-  "url_ovh": "https://waifu-best.s3.de.io.cloud.ovh.net/7585.png",
+  "width": 2250,
+  "height": 4000,
+  "byteSize": 7521088,
+  "url": "https://cdn.waifu.best/1553.png",
+  "url_23m": "https://waifu-best.s3-fra.23m.com/1553.png",
+  "url_gcore": "https://gcore-cdn.waifu.best/1553.png",
+  "url_ovh": "https://waifu-best.s3.de.io.cloud.ovh.net/1553.png",
   "tags": [
-    {
-      "id": 7,
-      "name": "Oppai",
-      "slug": "oppai",
-      "description": "Large-breasted women",
-      "reviewStatus": "Accepted",
-      "creatorId": null,
-      "imageCount": 0
-    },
     {
       "id": 12,
       "name": "Waifu",
@@ -54,8 +33,8 @@
   "addedToAlbumAt": null,
   "albums": [],
   "quote": {
-    "text": "Truth is exact correspondence with reality.",
-    "author": "Paramahansa Yogananda",
+    "text": "If you're not making mistakes, then you're not doing anything.",
+    "author": "John Wooden",
     "provider": "ZenQuotes"
   }
 }
