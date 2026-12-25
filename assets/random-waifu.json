@@ -1,33 +1,21 @@
 {
-  "id": 908,
-  "perceptualHash": "9f91f24fe0469a32",
-  "extension": ".png",
-  "dominantColor": "#D3BF86",
-  "source": "https://www.pixiv.net/en/artworks/69371629",
-  "artists": [
-    {
-      "id": 464,
-      "name": "mery",
-      "patreon": "",
-      "pixiv": "https://www.pixiv.net/users/2750098",
-      "twitter": "https://twitter.com/mery__S2_",
-      "deviantArt": "",
-      "reviewStatus": "Accepted",
-      "creatorId": null,
-      "imageCount": 0
-    }
-  ],
+  "id": 2083,
+  "perceptualHash": "b3e56aaa4924969b",
+  "extension": ".jpeg",
+  "dominantColor": "#796E73",
+  "source": "https://reddit.com/ju0711/",
+  "artists": [],
   "uploaderId": null,
   "uploadedAt": "2021-11-02T11:16:19.048684Z",
   "isNsfw": false,
   "isAnimated": false,
-  "width": 800,
-  "height": 1081,
-  "byteSize": 879704,
-  "url": "https://cdn.waifu.best/908.png",
-  "url_23m": "https://waifu-best.s3-fra.23m.com/908.png",
-  "url_gcore": "https://gcore-cdn.waifu.best/908.png",
-  "url_ovh": "https://waifu-best.s3.de.io.cloud.ovh.net/908.png",
+  "width": 1440,
+  "height": 2560,
+  "byteSize": 758681,
+  "url": "https://cdn.waifu.best/2083.jpeg",
+  "url_23m": "https://waifu-best.s3-fra.23m.com/2083.jpeg",
+  "url_gcore": "https://gcore-cdn.waifu.best/2083.jpeg",
+  "url_ovh": "https://waifu-best.s3.de.io.cloud.ovh.net/2083.jpeg",
   "tags": [
     {
       "id": 12,
@@ -40,13 +28,13 @@
     }
   ],
   "reviewStatus": "Accepted",
-  "favorites": 0,
+  "favorites": 1,
   "likedAt": null,
   "addedToAlbumAt": null,
   "albums": [],
   "quote": {
-    "text": "If you can't explain it simply, you don't understand it well enough.",
-    "author": "Albert Einstein",
+    "text": "Heroes don't need to talk about what they did.",
+    "author": "W.P. Kinsella",
     "provider": "ZenQuotes"
   }
 }
