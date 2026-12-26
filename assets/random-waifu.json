@@ -1,21 +1,21 @@
 {
-  "id": 2083,
-  "perceptualHash": "b3e56aaa4924969b",
+  "id": 1131,
+  "perceptualHash": "c01e1fe378cc8d0f",
   "extension": ".jpeg",
-  "dominantColor": "#796E73",
-  "source": "https://reddit.com/ju0711/",
+  "dominantColor": "#5B3A47",
+  "source": "https://reddit.com/h0g6ke/",
   "artists": [],
   "uploaderId": null,
   "uploadedAt": "2021-11-02T11:16:19.048684Z",
   "isNsfw": false,
   "isAnimated": false,
-  "width": 1440,
-  "height": 2560,
-  "byteSize": 758681,
-  "url": "https://cdn.waifu.best/2083.jpeg",
-  "url_23m": "https://waifu-best.s3-fra.23m.com/2083.jpeg",
-  "url_gcore": "https://gcore-cdn.waifu.best/2083.jpeg",
-  "url_ovh": "https://waifu-best.s3.de.io.cloud.ovh.net/2083.jpeg",
+  "width": 1002,
+  "height": 1200,
+  "byteSize": 1024376,
+  "url": "https://cdn.waifu.best/1131.jpeg",
+  "url_23m": "https://waifu-best.s3-fra.23m.com/1131.jpeg",
+  "url_gcore": "https://gcore-cdn.waifu.best/1131.jpeg",
+  "url_ovh": "https://waifu-best.s3.de.io.cloud.ovh.net/1131.jpeg",
   "tags": [
     {
       "id": 12,
@@ -33,8 +33,8 @@
   "addedToAlbumAt": null,
   "albums": [],
   "quote": {
-    "text": "Heroes don't need to talk about what they did.",
-    "author": "W.P. Kinsella",
+    "text": "Do not wait for leaders; do it alone, person to person.",
+    "author": "Mother Teresa",
     "provider": "ZenQuotes"
   }
 }
