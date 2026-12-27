@@ -1,22 +1,43 @@
 {
-  "id": 1131,
-  "perceptualHash": "c01e1fe378cc8d0f",
-  "extension": ".jpeg",
-  "dominantColor": "#5B3A47",
-  "source": "https://reddit.com/h0g6ke/",
-  "artists": [],
+  "id": 1292,
+  "perceptualHash": "ed59d094126e3f34",
+  "extension": ".jpg",
+  "dominantColor": "#D0B9B6",
+  "source": "https://twitter.com/pro_p24/status/1283444954774171648",
+  "artists": [
+    {
+      "id": 371,
+      "name": "Pro-p",
+      "patreon": "",
+      "pixiv": "",
+      "twitter": "https://twitter.com/pro_p24",
+      "deviantArt": "",
+      "reviewStatus": "Accepted",
+      "creatorId": null,
+      "imageCount": 0
+    }
+  ],
   "uploaderId": null,
   "uploadedAt": "2021-11-02T11:16:19.048684Z",
   "isNsfw": false,
   "isAnimated": false,
-  "width": 1002,
-  "height": 1200,
-  "byteSize": 1024376,
-  "url": "https://cdn.waifu.best/1131.jpeg",
-  "url_23m": "https://waifu-best.s3-fra.23m.com/1131.jpeg",
-  "url_gcore": "https://gcore-cdn.waifu.best/1131.jpeg",
-  "url_ovh": "https://waifu-best.s3.de.io.cloud.ovh.net/1131.jpeg",
+  "width": 2105,
+  "height": 4096,
+  "byteSize": 741842,
+  "url": "https://cdn.waifu.best/1292.jpg",
+  "url_23m": "https://waifu-best.s3-fra.23m.com/1292.jpg",
+  "url_gcore": "https://gcore-cdn.waifu.best/1292.jpg",
+  "url_ovh": "https://waifu-best.s3.de.io.cloud.ovh.net/1292.jpg",
   "tags": [
+    {
+      "id": 11,
+      "name": "Uniform",
+      "slug": "uniform",
+      "description": "Women wearing any kind of uniform, cosplay etc... ",
+      "reviewStatus": "Accepted",
+      "creatorId": null,
+      "imageCount": 0
+    },
     {
       "id": 12,
       "name": "Waifu",
@@ -33,8 +54,8 @@
   "addedToAlbumAt": null,
   "albums": [],
   "quote": {
-    "text": "Do not wait for leaders; do it alone, person to person.",
-    "author": "Mother Teresa",
+    "text": "Nothing is more real than nothing.",
+    "author": "Samuel Beckett",
     "provider": "ZenQuotes"
   }
 }
