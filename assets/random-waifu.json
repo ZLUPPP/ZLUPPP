@@ -1,16 +1,16 @@
 {
-  "id": 1292,
-  "perceptualHash": "ed59d094126e3f34",
+  "id": 7885,
+  "perceptualHash": "dad5e4ea0ac2788d",
   "extension": ".jpg",
-  "dominantColor": "#D0B9B6",
-  "source": "https://twitter.com/pro_p24/status/1283444954774171648",
+  "dominantColor": "#C4B7AD",
+  "source": "https://www.pixiv.net/artworks/101622818",
   "artists": [
     {
-      "id": 371,
-      "name": "Pro-p",
+      "id": 395,
+      "name": "ハム",
       "patreon": "",
-      "pixiv": "",
-      "twitter": "https://twitter.com/pro_p24",
+      "pixiv": "https://www.pixiv.net/users/18756125",
+      "twitter": "https://twitter.com/plot_sy",
       "deviantArt": "",
       "reviewStatus": "Accepted",
       "creatorId": null,
@@ -18,17 +18,26 @@
     }
   ],
   "uploaderId": null,
-  "uploadedAt": "2021-11-02T11:16:19.048684Z",
+  "uploadedAt": "2022-10-01T19:32:04.865218Z",
   "isNsfw": false,
   "isAnimated": false,
-  "width": 2105,
-  "height": 4096,
-  "byteSize": 741842,
-  "url": "https://cdn.waifu.best/1292.jpg",
-  "url_23m": "https://waifu-best.s3-fra.23m.com/1292.jpg",
-  "url_gcore": "https://gcore-cdn.waifu.best/1292.jpg",
-  "url_ovh": "https://waifu-best.s3.de.io.cloud.ovh.net/1292.jpg",
+  "width": 1712,
+  "height": 2048,
+  "byteSize": 434309,
+  "url": "https://cdn.waifu.best/7885.jpg",
+  "url_23m": "https://waifu-best.s3-fra.23m.com/7885.jpg",
+  "url_gcore": "https://gcore-cdn.waifu.best/7885.jpg",
+  "url_ovh": "https://waifu-best.s3.de.io.cloud.ovh.net/7885.jpg",
   "tags": [
+    {
+      "id": 7,
+      "name": "Oppai",
+      "slug": "oppai",
+      "description": "Large-breasted women",
+      "reviewStatus": "Accepted",
+      "creatorId": null,
+      "imageCount": 0
+    },
     {
       "id": 11,
       "name": "Uniform",
@@ -49,13 +58,13 @@
     }
   ],
   "reviewStatus": "Accepted",
-  "favorites": 1,
+  "favorites": 0,
   "likedAt": null,
   "addedToAlbumAt": null,
   "albums": [],
   "quote": {
-    "text": "Nothing is more real than nothing.",
-    "author": "Samuel Beckett",
+    "text": "Success is the child of drudgery and perseverance. It cannot be coaxed or bribed; pay the price and it is yours.",
+    "author": "Orison Swett Marden",
     "provider": "ZenQuotes"
   }
 }
