@@ -1,16 +1,16 @@
 {
-  "id": 8484,
-  "perceptualHash": "963a23c54d7a6da1",
-  "extension": ".png",
-  "dominantColor": "#6F605F",
-  "source": "https://www.patreon.com/posts/157006358?collection=1297399",
+  "id": 7395,
+  "perceptualHash": "cc4d1ba6e07326b9",
+  "extension": ".jpg",
+  "dominantColor": "#424254",
+  "source": "https://www.pixiv.net/en/artworks/94516828",
   "artists": [
     {
-      "id": 2568,
-      "name": "Zelgius AI Art",
-      "patreon": "https://www.patreon.com/cw/ZelgiusAI",
-      "pixiv": "",
-      "twitter": "",
+      "id": 200,
+      "name": "Ronme",
+      "patreon": "",
+      "pixiv": "https://www.pixiv.net/users/40186912",
+      "twitter": "https://twitter.com/Ron_me_S2",
       "deviantArt": "",
       "reviewStatus": "Accepted",
       "creatorId": null,
@@ -18,16 +18,16 @@
     }
   ],
   "uploaderId": null,
-  "uploadedAt": "2026-04-30T23:18:59.187667Z",
+  "uploadedAt": "2022-01-10T15:39:10.683132Z",
   "isNsfw": false,
   "isAnimated": false,
-  "width": 4704,
-  "height": 7264,
-  "byteSize": 18222606,
-  "url": "https://cdn.waifu.best/8484.png",
-  "url_23m": "https://waifu-best.s3-fra.23m.com/8484.png",
-  "url_gcore": "https://gcore-cdn.waifu.best/8484.png",
-  "url_ovh": "https://waifu-best.s3.de.io.cloud.ovh.net/8484.png",
+  "width": 3000,
+  "height": 4500,
+  "byteSize": 11844586,
+  "url": "https://cdn.waifu.best/7395.jpg",
+  "url_23m": "https://waifu-best.s3-fra.23m.com/7395.jpg",
+  "url_gcore": "https://gcore-cdn.waifu.best/7395.jpg",
+  "url_ovh": "https://waifu-best.s3.de.io.cloud.ovh.net/7395.jpg",
   "tags": [
     {
       "id": 12,
@@ -45,8 +45,8 @@
   "addedToAlbumAt": null,
   "albums": [],
   "quote": {
-    "text": "The future is no more uncertain than the present.",
-    "author": "Walt Whitman",
+    "text": "Watch what you say, and whatever you say, practice it.",
+    "author": "Soyen Shaku",
     "provider": "ZenQuotes"
   }
 }
