@@ -1,16 +1,16 @@
 {
-  "id": 2321,
-  "perceptualHash": "a55933a5648bd9b8",
-  "extension": ".jpg",
-  "dominantColor": "#4B495D",
-  "source": "https://www.pixiv.net/en/artworks/86142763",
+  "id": 8484,
+  "perceptualHash": "963a23c54d7a6da1",
+  "extension": ".png",
+  "dominantColor": "#6F605F",
+  "source": "https://www.patreon.com/posts/157006358?collection=1297399",
   "artists": [
     {
-      "id": 133,
-      "name": "Sion",
-      "patreon": "",
-      "pixiv": "https://www.pixiv.net/users/19209134",
-      "twitter": "https://twitter.com/Sion_tw",
+      "id": 2568,
+      "name": "Zelgius AI Art",
+      "patreon": "https://www.patreon.com/cw/ZelgiusAI",
+      "pixiv": "",
+      "twitter": "",
       "deviantArt": "",
       "reviewStatus": "Accepted",
       "creatorId": null,
@@ -18,26 +18,17 @@
     }
   ],
   "uploaderId": null,
-  "uploadedAt": "2021-11-02T11:16:19.048684Z",
+  "uploadedAt": "2026-04-30T23:18:59.187667Z",
   "isNsfw": false,
   "isAnimated": false,
-  "width": 2675,
-  "height": 4673,
-  "byteSize": 17772921,
-  "url": "https://cdn.waifu.best/2321.jpg",
-  "url_23m": "https://waifu-best.s3-fra.23m.com/2321.jpg",
-  "url_gcore": "https://gcore-cdn.waifu.best/2321.jpg",
-  "url_ovh": "https://waifu-best.s3.de.io.cloud.ovh.net/2321.jpg",
+  "width": 4704,
+  "height": 7264,
+  "byteSize": 18222606,
+  "url": "https://cdn.waifu.best/8484.png",
+  "url_23m": "https://waifu-best.s3-fra.23m.com/8484.png",
+  "url_gcore": "https://gcore-cdn.waifu.best/8484.png",
+  "url_ovh": "https://waifu-best.s3.de.io.cloud.ovh.net/8484.png",
   "tags": [
-    {
-      "id": 7,
-      "name": "Oppai",
-      "slug": "oppai",
-      "description": "Large-breasted women",
-      "reviewStatus": "Accepted",
-      "creatorId": null,
-      "imageCount": 0
-    },
     {
       "id": 12,
       "name": "Waifu",
@@ -49,13 +40,13 @@
     }
   ],
   "reviewStatus": "Accepted",
-  "favorites": 2,
+  "favorites": 1,
   "likedAt": null,
   "addedToAlbumAt": null,
   "albums": [],
   "quote": {
-    "text": "There is a cosmic law which says that every satisfaction must be paid for with a dissatisfaction.",
-    "author": "G.I. Gurdjieff",
+    "text": "The future is no more uncertain than the present.",
+    "author": "Walt Whitman",
     "provider": "ZenQuotes"
   }
 }
