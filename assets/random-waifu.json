@@ -1,16 +1,16 @@
 {
-  "id": 7395,
-  "perceptualHash": "cc4d1ba6e07326b9",
+  "id": 8097,
+  "perceptualHash": "92b432afa3a98cb6",
   "extension": ".jpg",
-  "dominantColor": "#424254",
-  "source": "https://www.pixiv.net/en/artworks/94516828",
+  "dominantColor": "#5B4E6B",
+  "source": "https://twitter.com/ringeko_tan/status/1648802162531618816",
   "artists": [
     {
-      "id": 200,
-      "name": "Ronme",
-      "patreon": "",
-      "pixiv": "https://www.pixiv.net/users/40186912",
-      "twitter": "https://twitter.com/Ron_me_S2",
+      "id": 1060,
+      "name": "Ringeko | 凛子",
+      "patreon": "https://patreon.com/ringeko_chan",
+      "pixiv": "https://www.pixiv.net/en/users/17134901",
+      "twitter": "https://twitter.com/ringeko_tan",
       "deviantArt": "",
       "reviewStatus": "Accepted",
       "creatorId": null,
@@ -18,16 +18,16 @@
     }
   ],
   "uploaderId": null,
-  "uploadedAt": "2022-01-10T15:39:10.683132Z",
+  "uploadedAt": "2023-04-24T18:35:13.988815Z",
   "isNsfw": false,
   "isAnimated": false,
-  "width": 3000,
-  "height": 4500,
-  "byteSize": 11844586,
-  "url": "https://cdn.waifu.best/7395.jpg",
-  "url_23m": "https://waifu-best.s3-fra.23m.com/7395.jpg",
-  "url_gcore": "https://gcore-cdn.waifu.best/7395.jpg",
-  "url_ovh": "https://waifu-best.s3.de.io.cloud.ovh.net/7395.jpg",
+  "width": 2668,
+  "height": 4096,
+  "byteSize": 842234,
+  "url": "https://cdn.waifu.best/8097.jpg",
+  "url_23m": "https://waifu-best.s3-fra.23m.com/8097.jpg",
+  "url_gcore": "https://gcore-cdn.waifu.best/8097.jpg",
+  "url_ovh": "https://waifu-best.s3.de.io.cloud.ovh.net/8097.jpg",
   "tags": [
     {
       "id": 12,
@@ -45,8 +45,8 @@
   "addedToAlbumAt": null,
   "albums": [],
   "quote": {
-    "text": "Watch what you say, and whatever you say, practice it.",
-    "author": "Soyen Shaku",
+    "text": "We think too much and feel too little.",
+    "author": "Charlie Chaplin",
     "provider": "ZenQuotes"
   }
 }
